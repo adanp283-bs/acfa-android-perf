@@ -25,6 +25,22 @@
 
 ---
 
+## 实测参考设备
+
+以下 60 FPS 实机数据均在以下硬件上采集：
+
+| 项目 | 参数 |
+| --- | --- |
+| **设备型号** | **iQOO Pad Pro 8.8"**（型号代码 `iPA2693`） |
+| **CPU** | 8 核 ARM64（6 × 3.63 GHz + 2 × 4.61 GHz） |
+| **GPU / 图形驱动** | **Qualcomm Adreno (TM) 840** · OpenGL ES 3.2 `V@0842.44.3` |
+| **关键扩展支持** | `GL_EXT_buffer_storage`、`GL_EXT_texture_compression_s3tc`、`EGL_KHR_create_context_no_error`、`EGL_ANDROID_presentation_time` |
+| **内存** | 16 GB RAM |
+| **屏幕** | 2304 × 1440（16:10，原生 16:9 渲染为 `2304 × 1296`，支持动态刷新率） |
+| **系统** | Android 17（OriginOS） |
+
+---
+
 ## 性能优化演进记录（`0.8` → `0.13`）
 
 | 版本 | 核心改动 | 实机效果（1080p，iQOO Pad Pro 8.8"） |

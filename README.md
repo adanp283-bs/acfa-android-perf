@@ -25,6 +25,22 @@ Offline Android ARM64 static-recompilation runtime & OpenGL ES 3.1/3.2 renderer 
 
 ---
 
+## Reference Test Device
+
+All real-device 60 FPS telemetry below was captured on:
+
+| Spec | Value |
+| --- | --- |
+| **Device** | **iQOO Pad Pro 8.8"** (model `iPA2693`) |
+| **CPU** | Octa-core ARM64 (6 × 3.63 GHz + 2 × 4.61 GHz) |
+| **GPU / Driver** | **Qualcomm Adreno (TM) 840** · OpenGL ES 3.2 `V@0842.44.3` |
+| **Key Extensions** | `GL_EXT_buffer_storage`, `GL_EXT_texture_compression_s3tc`, `EGL_KHR_create_context_no_error`, `EGL_ANDROID_presentation_time` |
+| **Memory** | 16 GB RAM |
+| **Display** | 2304 × 1440 (16:10; native 16:9 render target `2304 × 1296`, dynamic refresh rate) |
+| **OS** | Android 17 (OriginOS) |
+
+---
+
 ## Optimization Progression (`0.8` → `0.13`)
 
 | Version | Key Changes | Real-Device Impact (1080p, iQOO Pad Pro 8.8") |
