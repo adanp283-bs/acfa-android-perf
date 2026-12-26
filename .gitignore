@@ -1,0 +1,13 @@
+/build/
+/build-x86/
+/平板安装/
+/模拟器测试/
+/assets/boot/
+/assets/index.tsv
+/assets/pack.hdr
+/assets/boot.tsv
+/env.local.ps1
+*.p12
+*.pw
+*.log
+__pycache__/
