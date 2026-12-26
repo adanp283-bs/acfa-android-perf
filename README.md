@@ -1,5 +1,7 @@
 # ACFA Android Perf (0.13)
 
+**English** | [简体中文](README.zh-CN.md)
+
 Offline Android ARM64 static-recompilation runtime & OpenGL ES 3.1/3.2 renderer for *Armored Core: For Answer* (JP `BLJM55005 v01.02`), built on top of the MIT-licensed [ACFA-Port](LICENSE) and [AC4-Port](LICENSE-AC4) native ports.
 
 > **Disclaimer**: This repository contains **source code, build scripts, host tests, and documentation only**. It does **not** include any game data, recompiled game binaries, PlayStation 3 firmware, or encryption keys. *ARMORED CORE for Answer* is © FromSoftware, Inc. Users must supply their own legally obtained disc copy locally.
